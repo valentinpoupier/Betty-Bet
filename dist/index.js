@@ -55,6 +55,7 @@ const dns_1 = __importDefault(require("dns"));
 const node_schedule_1 = __importDefault(require("node-schedule"));
 const log_1 = require("./utils/log");
 const pointsManager_1 = require("./services/pointsManager");
+// Debilus
 (0, log_1.log)(`\n` +
     `   =============================\n` +
     `   ||        BETTY BET        ||\n` +
